@@ -1,0 +1,225 @@
+FILES WITH ENGLISH TEXT IN VISTALIA PROJECT
+============================================
+
+This document lists all Dart files that contain English text strings.
+
+PRIMARY ENGLISH FILES (All or mostly English):
+---------------------------------------------
+1. lib/features/auth/views/login_screen.dart
+   - "Welcome Back"
+   - "Sign in to continue"
+   - "Email", "Password"
+   - "Please enter your email"
+   - "Please enter your password"
+   - "LOGIN"
+   - "Forgot Password?"
+   - "Don't have an account?"
+   - "Sign Up"
+   - "Login failed. Please try again."
+
+2. lib/features/auth/views/signup_screen.dart
+   - "Create Account"
+   - "Sign up to get started"
+   - "Full Name", "Email", "Password"
+   - "Please enter your name"
+   - "Please enter your email"
+   - "Please enter your password"
+   - "SIGN UP"
+   - "Sign up failed. Please try again."
+
+3. lib/features/auth/views/forgot_password_screen.dart
+   - "Forgot Password"
+   - "Enter your email to reset your password"
+   - "Email"
+   - "RESET PASSWORD"
+   - "Reset link sent to your email!"
+
+4. lib/features/cart/views/cart_screen.dart
+   - "My Cart"
+   - "Your cart is empty"
+   - "Start Shopping"
+   - "Color:"
+   - "Increase quantity"
+   - "Decrease quantity"
+   - "Remove Item"
+   - "Are you sure you want to remove this item from your cart?"
+   - "Cancel", "Remove"
+   - "Item removed from cart"
+   - "Remove item"
+   - "Total"
+   - "CHECKOUT"
+
+5. lib/features/checkout/views/checkout_screen.dart
+   - "Checkout"
+   - "Order Summary"
+   - "Item Total", "Cart Total"
+   - "Shipping"
+   - "Free"
+   - "Total"
+   - "Shipping Address"
+   - "Full Name", "Phone Number", "Address", "City", "ZIP Code"
+   - "Please enter your name"
+   - "Please enter your phone number"
+   - "Please enter your address"
+   - "Required"
+   - "Payment Method"
+   - "Credit Card", "PayPal", "Cash on Delivery"
+   - "PLACE ORDER"
+
+6. lib/features/profile/views/profile_screen.dart
+   - "My Profile"
+   - "My Orders"
+   - "Shipping Addresses"
+   - "Payment Methods"
+   - "Settings"
+   - "LOGOUT"
+
+7. lib/features/profile/views/orders_screen.dart
+   - "My Orders"
+   - "No orders yet"
+   - "Delivered", "In Transit", "Processing"
+   - "items"
+   - "Total"
+   - "View Details"
+
+8. lib/features/profile/views/help_center_screen.dart
+   - "Help Center"
+   - "How can we help you?"
+   - "Find answers to common questions"
+   - "Search for help..."
+   - "Voice search coming soon"
+   - "Quick Actions"
+   - "Orders", "Chat", "Email Us", "Call Us"
+   - "Opening chat support..."
+   - "Calling support: 1-800-VISTALIA"
+   - "Frequently Asked Questions"
+   - FAQ questions and answers (all in English):
+     * "How do I track my order?"
+     * "What is your return policy?"
+     * "How long does shipping take?"
+     * "Can I cancel my order?"
+     * "Do you ship internationally?"
+     * "How do I change my password?"
+
+9. lib/features/profile/views/settings_screen.dart
+   - "Settings"
+   - "Notifications"
+   - "Enable Notifications"
+   - "Receive updates about your orders"
+   - "Email Notifications"
+   - "Receive notifications via email"
+   - "Push Notifications"
+   - "Receive push notifications"
+   - "Appearance"
+   - "Dark Mode"
+   - "Use dark theme"
+   - "Dark mode enabled"
+   - "Light mode enabled"
+   - "Language"
+   - "Select Language"
+   - "English", "Spanish", "French"
+   - "Account"
+   - "Change Password"
+   - "Privacy Policy"
+   - "Terms of Service"
+   - "Support"
+   - "Help Center"
+   - "Contact Us"
+   - "About"
+   - "Version 1.0.0"
+   - "Premium eyewear shopping experience"
+   - "Delete Account"
+   - "Are you sure you want to delete your account? This action cannot be undone."
+   - "Cancel", "Delete"
+   - "Account deletion requested"
+   - "DELETE ACCOUNT"
+
+10. lib/main.dart
+    - "Vistalia" (app title)
+
+MIXED ENGLISH/SPANISH FILES:
+----------------------------
+11. lib/features/home/views/home_screen.dart
+    - English: "Vistalia" (app name), "Eyeglasses", "Sunglasses", "Accessories"
+    - Spanish: "Cargando productos...", "Categorías", "Ver todas", "Productos Populares", "productos disponibles"
+
+12. lib/features/home/views/product_detail_screen.dart
+    - English: "Color"
+    - Spanish: "Descripción", "COMPRAR AHORA", "AGREGAR AL CARRITO", "Agregado al carrito"
+
+13. lib/features/checkout/views/confirmation_screen.dart
+    - English: "Email", "Confirmación enviada"
+    - Spanish: "¡Pedido Confirmado!", "Tu pedido ha sido procesado exitosamente", "Número de Pedido", "Total Pagado", "Envío", "2-3 días hábiles", "Ver Mis Pedidos", "Continuar Comprando"
+
+14. lib/features/home/views/search_screen.dart
+    - English: "Ray-Ban", "Sunglasses", "Eyeglasses", "Accessories"
+    - Spanish: "Buscar gafas...", "No se encontraron resultados", "Intenta con otros términos de búsqueda", "Búsquedas recientes", "Categorías populares", "Gafas de vista", "Gafas de sol", "Accesorios"
+
+ADDITIONAL ENGLISH FILES:
+--------------------------
+15. lib/features/profile/views/change_password_screen.dart
+    - "Change Password"
+    - "Update Password"
+    - "Keep your account secure"
+    - "Current Password"
+    - "New Password"
+    - "Confirm New Password"
+    - "Please enter your current password"
+    - "Please enter a new password"
+    - "Password must be at least 6 characters"
+    - "Please confirm your new password"
+    - "Passwords do not match"
+    - "Password Requirements"
+    - "At least 6 characters"
+    - "Mix of letters and numbers recommended"
+    - "Changing Password..."
+    - "Change Password"
+    - "Password Changed!"
+    - "Your password has been successfully updated"
+    - "OK"
+
+16. lib/features/profile/views/contact_screen.dart
+    - "Contact Us"
+    - "We're here to help!"
+    - "Get in touch with our support team"
+    - "Email", "Phone", "Live Chat"
+    - "support@vistalia.com"
+    - "+1 (800) VISTALIA"
+    - "Available 24/7"
+    - "Opening email client..."
+    - "Calling support..."
+    - "Opening live chat..."
+    - "Send us a message"
+    - "Your Name", "Email Address", "Subject", "Message"
+    - "Please enter your name"
+    - "Please enter your email"
+    - "Please enter a valid email"
+    - "Please enter a subject"
+    - "Please enter your message"
+    - "Sending..."
+    - "Send Message"
+    - "Message Sent!"
+    - "We'll get back to you within 24 hours"
+    - "OK"
+
+17. lib/features/auth/views/splash_screen.dart
+    - "Vistalia" (app name)
+
+FILES STILL TO CHECK:
+--------------------
+- lib/features/profile/views/privacy_policy_screen.dart
+- lib/features/profile/views/terms_of_service_screen.dart
+- lib/features/profile/views/payment_methods_screen.dart
+- lib/features/profile/views/addresses_screen.dart
+- lib/features/profile/views/order_detail_screen.dart
+- lib/features/home/viewmodels/home_viewmodel.dart
+- lib/features/auth/viewmodels/auth_viewmodel.dart
+- lib/features/checkout/viewmodels/checkout_viewmodel.dart
+
+SUMMARY:
+--------
+Total files with English text: 17+ confirmed files
+- 13 files with primarily English content
+- 4 files with mixed English/Spanish content
+- Additional files may need verification
+
